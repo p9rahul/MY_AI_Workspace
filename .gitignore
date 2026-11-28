@@ -2,3 +2,4 @@
 .Python
 **/**/.rkenv
 **/**/__pycache__
+**/**/memory.db
