@@ -138,7 +138,8 @@ We will continue using the local Ollama setup from our earlier RAG work.
 - Create:
   day12/embeddings.py
 
-`from openai import OpenAI
+```python
+from openai import OpenAI
 client = OpenAI(
 base_url="http://localhost:11434/v1",
 api_key="ollama"
@@ -163,7 +164,8 @@ embedded_chunks.append({
 "chunk_id": chunk["chunk_id"],
 "embedding": embedding //this is newly added, above it was not there
 })
-return embedded_chunks`
+return embedded_chunks
+```
 
 - Now every chunk contains:
   •Text
