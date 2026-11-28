@@ -3,3 +3,4 @@
 **/**/.rkenv
 **/**/__pycache__
 **/**/memory.db
+**/**/chroma_db
